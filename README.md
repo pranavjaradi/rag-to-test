@@ -1,6 +1,5 @@
 # 🛡️ RagSense
-## Making sense of non-deterministic LLM outputs.
-
+### Making sense of non-deterministic LLM outputs.
 RagSense is a modular, Python-based testing framework designed for SDETs and AI Engineers who need to bring traditional QA rigor to non-deterministic RAG pipelines.
 
 ---
