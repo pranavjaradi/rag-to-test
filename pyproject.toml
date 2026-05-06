@@ -1,0 +1,18 @@
+[project]
+name = "pythonproject"
+version = "0.1.0"
+description = "QA Project of a RAG Application."
+requires-python = ">=3.9"
+dependencies = [
+    "allure-pytest>=2.16.0",
+    "faiss-cpu>=1.13.0",
+    "numpy>=2.0.2",
+    "openai>=2.34.0",
+    "pytest>=8.4.2",
+    "pytest-html>=4.2.0",
+    "python-dotenv>=1.2.1",
+    "requests>=2.32.5",
+    "ruff>=0.15.12",
+    "scikit-learn>=1.6.1",
+    "tiktoken>=0.12.0",
+]

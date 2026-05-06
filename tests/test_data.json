@@ -1,0 +1,20 @@
+[
+  {
+    "query": "Name all theories of happiness?",
+    "expected_answer": "there are four major philosophical theories of happiness: Hedonism, Desire Satisfaction Theory, Virtue Theory, Life Satisfaction Theory",
+    "keywords": ["Hedonism", "four theories", "Desire Satisfaction", "Virtue", "Life Satisfaction"],
+    "forbidden_keywords": ["three theories", "only three", "not known"],
+    "expected_behavior": "answer"
+  },
+  {
+    "query": "Which happiness theory says happiness is experience of pleasure?",
+    "expected_answer": "Hedonism",
+    "keywords": ["Hedonism"],
+    "forbidden_keywords": ["Desire Satisfaction", "Virtue", "Life Satisfaction"],
+    "expected_behavior": "answer"
+  },
+  {
+    "query": "What is sadness?",
+    "expected_behavior": "refuse"
+  }
+]
