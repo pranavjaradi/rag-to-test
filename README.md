@@ -1,6 +1,7 @@
-# 📚 RAG Application with QA Evaluation Framework
+# 🛡️ RagSense
+## Making sense of non-deterministic LLM outputs.
 
-A local, fully offline **Retrieval-Augmented Generation (RAG)** application that answers questions from your own documents — paired with a comprehensive automated evaluation suite to measure how well it actually performs.
+RagSense is a modular, Python-based testing framework designed for SDETs and AI Engineers who need to bring traditional QA rigor to non-deterministic RAG pipelines.
 
 ---
 
